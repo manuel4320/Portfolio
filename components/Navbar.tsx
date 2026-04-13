@@ -12,11 +12,31 @@ export default function Navbar({ theme, onThemeChange, lang, onLangChange }: Nav
   const isDark = theme === "black";
 
   const navLinks = {
-    ES: { about: "Sobre mí", projects: "Proyectos", contact: "Contacto" },
-    EN: { about: "About", projects: "Projects", contact: "Contact" },
+    ES: {
+      home: "Inicio",
+      about: "Sobre mí",
+      projects: "Proyectos",
+      academic: "Exp. Académica",
+      contact: "Contacto",
+    },
+    EN: {
+      home: "Home",
+      about: "About",
+      projects: "Projects",
+      academic: "Academic Exp.",
+      contact: "Contact",
+    },
   };
 
+  const themeLabels = {
+    ES: { black: "Negro", white: "Blanco" },
+    EN: { black: "Black", white: "Wite" },
+  };
+
+
+
   const t = navLinks[lang];
+  const tTheme = themeLabels[lang];
 
   return (
     <nav
@@ -60,8 +80,10 @@ export default function Navbar({ theme, onThemeChange, lang, onLangChange }: Nav
         {/* Nav links */}
         <div className="flex items-center gap-4 flex-wrap">
           {[
+            { href: "#home", label: t.home },
             { href: "#about", label: t.about },
             { href: "#projects", label: t.projects },
+            { href: "#academic", label: t.academic },
             { href: "#contact", label: t.contact },
           ].map(({ href, label }) => (
             <a
@@ -91,7 +113,7 @@ export default function Navbar({ theme, onThemeChange, lang, onLangChange }: Nav
             }`}
             title="GitHub"
           >
-            🐱
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" />
           </a>
           <a
             href="https://linkedin.com/in/manuel-viveros-realpe-510105402"
@@ -104,7 +126,7 @@ export default function Navbar({ theme, onThemeChange, lang, onLangChange }: Nav
             }`}
             title="LinkedIn"
           >
-            in
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" />
           </a>
           <a
             href="mailto:manuelviverosrealpe@gmail.com"
@@ -115,7 +137,7 @@ export default function Navbar({ theme, onThemeChange, lang, onLangChange }: Nav
             }`}
             title="Email"
           >
-            @
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Microsoft_Outlook_Icon_%282025%E2%80%93present%29.svg" />
           </a>
         </div>
 
@@ -135,7 +157,7 @@ export default function Navbar({ theme, onThemeChange, lang, onLangChange }: Nav
                   : "border-gray/30 text-gray hover:border-navyLight"
               }`}
             >
-              {t.charAt(0).toUpperCase() + t.slice(1)}
+              {t === "black" ? tTheme.black : tTheme.white}
             </button>
           ))}
         </div>

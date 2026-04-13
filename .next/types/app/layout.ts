@@ -1,4 +1,4 @@
-// File: /home/m4n-u/Descargas/m4nu-portfolio/app/layout.tsx
+// File: /home/m4n-u/m4nu-portfolio/app/layout.tsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

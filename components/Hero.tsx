@@ -10,6 +10,7 @@ export default function Hero({ theme, lang }: HeroProps) {
 
   const text = {
     ES: {
+      id: "#home",
       greeting: "¡HOLA MUNDO!",
       name: "SOY M4NU",
       desc: "Estudiante de Ingeniería aprendiendo sobre lenguajes backend como Node.js, Java, Python, C# y más",
@@ -17,6 +18,7 @@ export default function Hero({ theme, lang }: HeroProps) {
       cv: "CV",
     },
     EN: {
+      id: "#home",
       greeting: "¡HELLO WORLD!",
       name: "IM M4NU",
       desc: "Engineer Student and learning about backend languages like Node.js, Java, Python, C# and other ones",
@@ -28,7 +30,7 @@ export default function Hero({ theme, lang }: HeroProps) {
   const t = text[lang];
 
   return (
-    <section className="flex justify-center py-12 px-4">
+    <section id="home" className="flex justify-center py-12 px-4">
       <div
         className={`relative border-2 p-6 max-w-sm w-full ${
           isDark

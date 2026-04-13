@@ -566,9 +566,6 @@ video {
 .mt-2{
   margin-top: 0.5rem;
 }
-.block{
-  display: block;
-}
 .inline-block{
   display: inline-block;
 }
@@ -610,6 +607,9 @@ video {
 }
 .max-w-sm{
   max-width: 24rem;
+}
+.max-w-6xl{
+  max-width: 72rem;
 }
 .flex-shrink-0{
   flex-shrink: 0;
@@ -658,11 +658,11 @@ video {
 .overflow-hidden{
   overflow: hidden;
 }
-.rounded-full{
-  border-radius: 9999px;
-}
 .rounded-\[50\%\]{
   border-radius: 50%;
+}
+.rounded-full{
+  border-radius: 9999px;
 }
 .border{
   border-width: 1px;
@@ -886,14 +886,6 @@ video {
 .font-pixel{
   font-family: 'Press Start 2P', monospace;
 }
-.text-3xl{
-  font-size: 1.875rem;
-  line-height: 2.25rem;
-}
-.text-4xl{
-  font-size: 2.25rem;
-  line-height: 2.5rem;
-}
 .text-base{
   font-size: 1rem;
   line-height: 1.5rem;
@@ -943,15 +935,9 @@ video {
   --tw-text-opacity: 1;
   color: rgb(0 245 255 / var(--tw-text-opacity, 1));
 }
-.text-cyan\/20{
-  color: rgb(0 245 255 / 0.2);
-}
 .text-gray{
   --tw-text-opacity: 1;
   color: rgb(136 153 170 / var(--tw-text-opacity, 1));
-}
-.text-gray\/40{
-  color: rgb(136 153 170 / 0.4);
 }
 .text-gray\/60{
   color: rgb(136 153 170 / 0.6);
@@ -963,15 +949,6 @@ video {
 .text-navyLight{
   --tw-text-opacity: 1;
   color: rgb(26 45 66 / var(--tw-text-opacity, 1));
-}
-.text-navyLight\/20{
-  color: rgb(26 45 66 / 0.2);
-}
-.text-navyLight\/30{
-  color: rgb(26 45 66 / 0.3);
-}
-.text-navyLight\/40{
-  color: rgb(26 45 66 / 0.4);
 }
 .text-navyLight\/50{
   color: rgb(26 45 66 / 0.5);
@@ -1003,9 +980,6 @@ video {
 .underline-offset-2{
   text-underline-offset: 2px;
 }
-.opacity-20{
-  opacity: 0.2;
-}
 .shadow-lg{
   --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
   --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
@@ -1027,11 +1001,6 @@ video {
 }
 .transition-colors{
   transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
-  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-  transition-duration: 150ms;
-}
-.transition-opacity{
-  transition-property: opacity;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
 }
@@ -1223,9 +1192,6 @@ body.theme-white {
 }
 .hover\:underline:hover{
   text-decoration-line: underline;
-}
-.group:hover .group-hover\:opacity-40{
-  opacity: 0.4;
 }
 @media (min-width: 640px){
 

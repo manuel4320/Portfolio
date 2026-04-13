@@ -38,7 +38,7 @@ export default function Home() {
         <Contact theme={theme} lang={lang} />
       </main>
 
-      <Footer theme={theme} />
+      <Footer theme={theme} lang={lang} />
     </div>
   );
 }

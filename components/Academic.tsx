@@ -32,7 +32,7 @@ export default function Academic({ theme, lang }: AcademicProps) {
   };
 
   return (
-    <section className="py-8 px-4">
+    <section id="academic"className="py-8 px-4">
       <div className="max-w-5xl mx-auto">
         <div
           className={`border p-6 ${
